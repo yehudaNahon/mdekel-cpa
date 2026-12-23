@@ -46,5 +46,15 @@ const direction = directionFor(locale);
       <slot />
     </main>
     <Footer locale={locale} />
+    <script>
+      import { capturePageview } from "../lib/analytics";
+
+      if (import.meta.env.PROD) {
+        capturePageview(
+          import.meta.env.PUBLIC_POSTHOG_PROJECT_TOKEN,
+          import.meta.env.PUBLIC_POSTHOG_HOST,
+        );
+      }
+    </script>
   </body>
 </html>
