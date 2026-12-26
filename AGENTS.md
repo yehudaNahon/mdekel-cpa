@@ -117,7 +117,7 @@ In particular:
 
 - The contact form is intentionally disabled and must not appear to submit or
   store data until an approved secure service is connected.
-- `astro.config.mjs` still uses `https://example.com` as the site URL.
+- `astro.config.mjs` uses `https://mdekel.com` as the canonical site URL.
 - Professional, accounting, and tax claims require review for the intended
   jurisdiction before launch.
 - Do not add secrets or sensitive client information to the repository.
