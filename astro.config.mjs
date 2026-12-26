@@ -27,7 +27,7 @@ const legacyArticleRedirects = Object.fromEntries(
 
 // https://astro.build/config
 export default defineConfig({
-  site: "https://example.com",
+  site: "https://mdekel.com",
   redirects: legacyArticleRedirects,
   i18n: {
     defaultLocale: "he",
